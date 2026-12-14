@@ -1,5 +1,7 @@
 # Sonic Generations for iPhone and iPad
 
+[![Listed on PlayPorted](https://playported.com/badge.svg)](https://playported.com/ports/3817-sonic-generations/)
+
 A static recompilation of *Sonic Generations* (Xbox 360, 2011) for iOS, based on
 [Sonic Generations Recompiled](https://github.com/Player124413/Sonic-Generations-recomp-android-and-pc-edition)
 by Player124413. The game's PowerPC code is translated ahead of time to C++ and compiled for
